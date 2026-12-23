@@ -6,7 +6,7 @@ import StudentList from "./components/StudentList";
 const initialStudents = [
   {
     id: "BC006",
-    name: "Abraham takale",
+    name: "jhoni peter",
     email: "abrahamtakale11@gmail.com",
     course: "full satck developer",
     avatar: "https://i.pravatar.cc/150?img=2",
