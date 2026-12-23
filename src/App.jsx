@@ -1,14 +1,57 @@
+import { useState } from "react";
+import Header from "./components/Header";
+import SearchBar from "./components/SearchBar";
 import StudentList from "./components/StudentList";
+
+const initialStudents = [
+  {
+    id: "BC001",
+    name: "Abdi Tolosa",
+    email: "abdi@example.com",
+    course: "Frontend Development",
+    avatar: "https://i.pravatar.cc/150?img=12",
+  },
+  {
+    id: "BC002",
+    name: "Chaltu Bekele",
+    email: "chaltu@example.com",
+    course: "Backend Development",
+    avatar: "https://i.pravatar.cc/150?img=5",
+  },
+  {
+    id: "BC003",
+    name: "Hana Tesfaye",
+    email: "hana@example.com",
+    course: "UI/UX Design",
+    avatar: "https://i.pravatar.cc/150?img=9",
+  },
+  {
+    id: "BC004",
+    name: "Dawit Alemu",
+    email: "dawit@example.com",
+    course: "Full Stack Development",
+    avatar: "https://i.pravatar.cc/150?img=15",
+  },
+];
 
 function App() {
   const [students] = useState(initialStudents);
+  const [search, setSearch] = useState("");
+
+  const query = search.trim().toLowerCase();
+  const filteredStudents = students.filter(
+    (student) =>
+      student.name.toLowerCase().includes(query) ||
+      student.course.toLowerCase().includes(query),
+  );
 
   return (
     <div className="app">
       <Header />
-      <StudentList students={students} />
+      <SearchBar search={search} onSearchChange={setSearch} />
+      <StudentList students={filteredStudents} />
     </div>
   );
 }
 
-export default StudentList;
+export default App;
