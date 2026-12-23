@@ -1,15 +1,25 @@
-# React Bootcamp Directory
+# 📚 React Bootcamp Directory
 
-A React app that displays bootcamp students with live search.
+A responsive React app to browse and search bootcamp students.
 
-## Features
-- Reusable components: Header, SearchBar, StudentList, StudentCard
-- Data passed with props
-- State managed with useState
-- Live search by name or course
-- Cards rendered with map()
-- Responsive design
+![App screenshot](screenshot.png)
 
-## Run locally
-npm install
-npm run dev
+## ✨ Features
+
+- 🔍 Live search by name or course
+- 🧩 Reusable components: Header, SearchBar, StudentList, StudentCard
+- 📦 Props and useState
+- 📱 Responsive design
+
+## 🛠️ Built With
+
+React, Vite, CSS
+
+## 🚀 Run Locally
+
+    npm install
+    npm run dev
+
+## 👤 Author
+
+[Abraham Takale](https://github.com/abraham-takale)
