@@ -5,6 +5,13 @@ import StudentList from "./components/StudentList";
 
 const initialStudents = [
   {
+    id: "BC006",
+    name: "Abraham takale",
+    email: "abrahamtakale11@gmail.com",
+    course: "full satck developer",
+    avatar: "https://i.pravatar.cc/150?img=2",
+  },
+  {
     id: "BC001",
     name: "Abdi Tolosa",
     email: "abdi@example.com",
@@ -23,14 +30,14 @@ const initialStudents = [
     name: "Hana Tesfaye",
     email: "hana@example.com",
     course: "UI/UX Design",
-    avatar: "https://i.pravatar.cc/150?img=9",
+    avatar: "https://i.pravatar.cc/150?img=21",
   },
   {
     id: "BC004",
     name: "Dawit Alemu",
     email: "dawit@example.com",
     course: "Full Stack Development",
-    avatar: "https://i.pravatar.cc/150?img=15",
+    avatar: "https://i.pravatar.cc/150?img=18",
   },
 ];
 
