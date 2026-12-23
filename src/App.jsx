@@ -12,32 +12,32 @@ const initialStudents = [
     avatar: "https://i.pravatar.cc/150?img=2",
   },
   {
-    id: "BC001",
-    name: "Abdi Tolosa",
-    email: "abdi@example.com",
-    course: "Frontend Development",
-    avatar: "https://i.pravatar.cc/150?img=12",
-  },
-  {
-    id: "BC002",
-    name: "Chaltu Bekele",
-    email: "chaltu@example.com",
-    course: "Backend Development",
-    avatar: "https://i.pravatar.cc/150?img=5",
-  },
-  {
-    id: "BC003",
-    name: "Hana Tesfaye",
-    email: "hana@example.com",
-    course: "UI/UX Design",
-    avatar: "https://i.pravatar.cc/150?img=21",
-  },
-  {
     id: "BC004",
     name: "Dawit Alemu",
     email: "dawit@example.com",
     course: "Full Stack Development",
     avatar: "https://i.pravatar.cc/150?img=18",
+  },
+  {
+    id: "BC002",
+    name: "Hana Tesfaye",
+    email: "hana@example.com",
+    course: "Backend Development",
+    avatar: "https://i.pravatar.cc/150?img=5",
+  },
+  {
+    id: "BC003",
+    name: "merry Teaye",
+    email: "chaltu@example.com",
+    course: "UI/UX Design",
+    avatar: "https://i.pravatar.cc/150?img=21",
+  },
+  {
+    id: "BC001",
+    name: "Abdi Tolosa",
+    email: "abdi@example.com",
+    course: "Frontend Development",
+    avatar: "https://i.pravatar.cc/150?img=12",
   },
 ];
 
